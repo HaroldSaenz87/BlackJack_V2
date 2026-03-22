@@ -23,3 +23,4 @@ A Blackjack card game built with React, TypeScript, and Tailwind CSS. Converted 
 ---
 ![blackjackmain](https://github.com/user-attachments/assets/ed1b74dc-9299-492d-82f8-267301ce63bc)
 
+![Screenshot 2026-03-21 201331](https://github.com/user-attachments/assets/e5bbd4c6-83bf-427b-b470-7421fb8c5424)
